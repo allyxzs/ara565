@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440" role="img" aria-label="Prazos dos protocolos da demo do ARA 565">
+<rect width="820" height="440" fill="#f4efe2"/>
+<rect x="40" y="28" width="740" height="64" rx="8" fill="#123528"/>
+<text x="64" y="56" font-family="monospace" font-size="24" fill="#ffb000">SENHA A-001 · GUICHÊ 03</text>
+<text x="64" y="80" font-family="monospace" font-size="13" fill="#cfe3d6">ARA 565 — Serviços Públicos · prazos da demo (referência 2026-12-15)</text>
+<line x1="430" y1="120" x2="430" y2="330" stroke="#8a7a5c" stroke-width="2"/>
+<text x="418" y="352" font-family="monospace" font-size="12" fill="#5c4f38">hoje</text>
+<text x="40" y="145" font-family="monospace" font-size="14" fill="#123528">A-001 2026.004512</text>
+<rect x="412" y="132" width="18" height="18" rx="3" fill="#b03a2e"/>
+<text x="716" y="145" font-family="monospace" font-size="13" fill="#b03a2e">-3 d · vencido</text>
+<text x="40" y="197" font-family="monospace" font-size="14" fill="#123528">A-002 INSS-8841</text>
+<rect x="430" y="184" width="24" height="18" rx="3" fill="#d98a00"/>
+<text x="716" y="197" font-family="monospace" font-size="13" fill="#d98a00">+4 d · urgente</text>
+<text x="40" y="249" font-family="monospace" font-size="14" fill="#123528">A-003 DET-2210</text>
+<rect x="430" y="236" width="156" height="18" rx="3" fill="#1e7a4c"/>
+<text x="716" y="249" font-family="monospace" font-size="13" fill="#1e7a4c">+26 d · no_prazo</text>
+<text x="40" y="312" font-family="monospace" font-size="14" fill="#123528">Documentos pendentes: 3 · benefícios ativos: 2</text>
+<text x="40" y="416" font-family="monospace" font-size="12" fill="#8a7a5c">Organização apenas: não garante benefício nem substitui o órgão oficial. Gráfico gerado pelo próprio ARA 565.</text>
+</svg>

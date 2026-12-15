@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-label="Logo do ARA 565: senha de atendimento">
+<rect x="26" y="18" width="140" height="156" rx="10" fill="#fff8e6" stroke="#123528" stroke-width="5"/>
+<rect x="26" y="18" width="140" height="36" rx="10" fill="#0d2b1f"/>
+<text x="96" y="43" text-anchor="middle" font-family="monospace" font-size="17" font-weight="bold" fill="#ffb000">ARA 565</text>
+<text x="96" y="98" text-anchor="middle" font-family="monospace" font-size="34" font-weight="bold" fill="#123528">A-565</text>
+<text x="96" y="124" text-anchor="middle" font-family="monospace" font-size="14" fill="#5c4f38">GUICHÊ 03</text>
+<line x1="42" y1="140" x2="150" y2="140" stroke="#a99e7d" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="96" cy="158" r="7" fill="#b03a2e"/>
+</svg>
