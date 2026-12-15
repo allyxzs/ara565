@@ -1,0 +1,110 @@
+{
+  "cidadao": "Cidadã de exemplo",
+  "protocolos": [
+    {
+      "numero": "2026.004512",
+      "orgao": "Prefeitura",
+      "servico": "Alvará de reforma",
+      "abertura": "2026-11-20",
+      "prazo": "2026-12-12",
+      "status": "aguardando_documento",
+      "documentos": [
+        {
+          "nome": "RG e CPF",
+          "entregue": true
+        },
+        {
+          "nome": "Comprovante de residência",
+          "entregue": true
+        },
+        {
+          "nome": "Planta assinada",
+          "entregue": false
+        },
+        {
+          "nome": "ART do responsável",
+          "entregue": false
+        }
+      ]
+    },
+    {
+      "numero": "INSS-8841",
+      "orgao": "INSS",
+      "servico": "Revisão de benefício",
+      "abertura": "2026-12-01",
+      "prazo": "2026-12-19",
+      "status": "em_analise",
+      "documentos": [
+        {
+          "nome": "Documento de identidade",
+          "entregue": true
+        },
+        {
+          "nome": "Carta de concessão",
+          "entregue": true
+        },
+        {
+          "nome": "Extrato CNIS",
+          "entregue": true
+        }
+      ]
+    },
+    {
+      "numero": "DET-2210",
+      "orgao": "Detran",
+      "servico": "Renovação da CNH",
+      "abertura": "2026-12-05",
+      "prazo": "2027-01-10",
+      "status": "aberto",
+      "documentos": [
+        {
+          "nome": "CNH atual",
+          "entregue": true
+        },
+        {
+          "nome": "Exame médico",
+          "entregue": false
+        }
+      ]
+    },
+    {
+      "numero": "2026.003900",
+      "orgao": "Prefeitura",
+      "servico": "Isenção de IPTU",
+      "abertura": "2026-10-02",
+      "prazo": "2026-11-30",
+      "status": "concluido",
+      "documentos": [
+        {
+          "nome": "Escritura",
+          "entregue": true
+        },
+        {
+          "nome": "Comprovante de renda",
+          "entregue": true
+        }
+      ]
+    }
+  ],
+  "beneficios": [
+    {
+      "nome": "Bolsa Família (exemplo)",
+      "orgao": "Governo Federal",
+      "situacao": "ativo",
+      "proximaRevisao": "2027-03-01",
+      "valorMensal": 600
+    },
+    {
+      "nome": "Tarifa social de energia (exemplo)",
+      "orgao": "Concessionária",
+      "situacao": "ativo",
+      "proximaRevisao": "2026-12-28",
+      "valorMensal": 85.5
+    },
+    {
+      "nome": "Auxílio transporte (exemplo)",
+      "orgao": "Prefeitura",
+      "situacao": "em_analise"
+    }
+  ]
+}
